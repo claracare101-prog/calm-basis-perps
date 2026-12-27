@@ -1,0 +1,1 @@
+{"description":"Low-leverage BTC/ETH perpetuals desk for predicted.gg (paper only)","engines":{"node":">=22"},"name":"calm-basis-perps","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
